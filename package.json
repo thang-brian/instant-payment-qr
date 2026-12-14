@@ -1,0 +1,42 @@
+{
+  "name": "instant-payment-qr",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript payload generators for 7 national instant-payment QR standards (VietQR, UPI, PayNow, PromptPay, SEPA/GiroCode, FPS, Pix).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "vietqr",
+    "upi-qr",
+    "paynow",
+    "promptpay",
+    "sepa-qr",
+    "girocode",
+    "fps-qr",
+    "pix-qr",
+    "emvco",
+    "crc16"
+  ],
+  "author": "Chotzy (https://www.chotzy.com)",
+  "homepage": "https://www.chotzy.com/en/tools",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "vitest": "^3.2.7"
+  }
+}
